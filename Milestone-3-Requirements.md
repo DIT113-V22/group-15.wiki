@@ -13,7 +13,7 @@ F5 The user should be able to speak to the car to get assistance when they searc
 
 Non-Functional Requirements: 
 
-NF 1. The assistant should be easy to be operated by admins / store personnel. 
+NF 1. The assistant should be easy to be operated by admins / store personnel, especially when the store items are relocated it should not require programming knowledge to change the assistant. 
 
 NF 2. The software and the hardware elements of the assistant need to be well aligned with each other. 
 
