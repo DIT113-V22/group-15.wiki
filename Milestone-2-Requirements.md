@@ -1,4 +1,4 @@
-Functional requirements:
+Functional Requirements:
 
 F1. The assistant should be able to recognize voice commands from a user.
 
@@ -12,7 +12,8 @@ F5. The assistant should be able to present options similar to the interpreted i
 
 F6. The assistant should be able to answer with a voice.
 
-Non-functional requirements: 
+
+Non-Functional Requirements: 
 
 NF 1. The assistant should be able to interpret the user voice command without putting great focus on each single word.
 
