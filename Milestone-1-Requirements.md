@@ -15,8 +15,8 @@ F6. The assistant should be able to have a predefined path.
 
 Non-Functional Requirements:
 
-NF8. The assistant should be secure for both people and the location while navigating around. 
+NF 1. The assistant should be secure for both people and the location while navigating around. 
 
-NF9. The assistant should perform in a way that saves its battery life for a longer time of use. 
+NF 2. The assistant should perform in a way that saves its battery life for a longer time of use. 
 
-NF10. In case of an error, the assistant should be relatively easy to fix. 
+NF 3. In case of an error, the assistant should be relatively easy to fix. 
