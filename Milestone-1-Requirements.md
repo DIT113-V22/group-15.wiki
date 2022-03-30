@@ -1,3 +1,5 @@
+Functional Requirements:
+
 F1. The user should be able to control the car manually in case it got stuck at some certain location.
 
 F2. The assistant should be able to drive aimlessly around the store to get noticed by the shop customers.
