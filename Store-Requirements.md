@@ -1,4 +1,4 @@
-### **Functional Requirements:**
+## **#Functional Requirements:**
 
 - F1: The store should have aisles that the shopping assistant can move through.
 
