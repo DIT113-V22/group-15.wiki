@@ -4,5 +4,5 @@
 
 -NF2: The store should have necessary products.
 
--NF3: The store should have a intuitive appearance.
+-NF3: The store should have an intuitive appearance.
 
