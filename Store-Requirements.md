@@ -8,6 +8,8 @@
 
 -NF2: The store should have necessary products.
 
--NF3: The store should have an intuitive appearance.
+-NF3: The store should have an intuitive appearance. 
+
+-NF3: The store aisles should be clear of too much obstacles so the shopping assistant can move faster.
 
 
