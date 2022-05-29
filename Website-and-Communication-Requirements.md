@@ -1,4 +1,4 @@
-**## Functional Requirements:**
+## **Functional Requirements:**
 
 * F1. The app should have an interface that allows different types of user e.g., employee and customer. 
 
@@ -11,7 +11,7 @@
 * F5. The user should get useful information when they search for certain items.
 
 
-**## Non-Functional Requirements: **
+## **Non-Functional Requirements:**
 
 * NF 1. The assistant should be easy to be operated by admins/store personnel, especially when the store items are relocated it should not require programming knowledge to change the assistant. 
 
