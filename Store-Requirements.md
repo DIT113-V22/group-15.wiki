@@ -1,6 +1,6 @@
 ## **#Functional Requirements:**
 
-- F1: The store should have aisles that the shopping assistant can move through.
+- F1: The store should have aisles/passage that the shopping assistant can move through.
 
 ## **Non-Functional Requirements:**
 
@@ -10,6 +10,6 @@
 
 -NF3: The store should have an intuitive appearance. 
 
--NF3: The store aisles should be clear of too much obstacles so the shopping assistant can move faster.
+-NF3: The store aisles/passage should be clear of too much obstacles so the shopping assistant can move faster.
 
 
